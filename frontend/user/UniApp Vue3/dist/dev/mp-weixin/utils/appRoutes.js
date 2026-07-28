@@ -1,0 +1,31 @@
+"use strict";
+const USER_APP_ROUTES = {
+  home: "/pages/home/index",
+  store: "/pages/store/index",
+  storeDetail: "/pages/store/detail",
+  order: "/pages/order/index",
+  orderDetail: "/pages/order/detail",
+  orderRenewal: "/pages/order/renewal",
+  me: "/pages/me/index",
+  meProfile: "/pages/me/profile",
+  meCoupons: "/pages/me/coupons",
+  meMemberCards: "/pages/me/member-cards",
+  meWalletFlows: "/pages/me/wallet-flows",
+  mePointsFlows: "/pages/me/points-flows",
+  meRecharge: "/pages/me/recharge",
+  meRechargeOrders: "/pages/me/recharge-orders",
+  meBenefitOrders: "/pages/me/benefit-orders",
+  login: "/pages/auth/login",
+  bindMobile: "/pages/auth/login?mode=bind-mobile",
+  booking: "/pages/booking/index",
+  bookingConfirm: "/pages/booking/confirm",
+  bookingResult: "/pages/booking/result",
+  content: "/pages/content/index",
+  contentArticle: "/pages/content/article",
+  contentFaq: "/pages/content/faq",
+  contentActivity: "/pages/content/activity",
+  contentMessages: "/pages/content/messages",
+  media: "/pages/media/index",
+  mediaShareVisitors: "/pages/media/share-visitors"
+};
+exports.USER_APP_ROUTES = USER_APP_ROUTES;

@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "CommonJS",
+    "moduleResolution": "Node",
+    "lib": ["ES2020", "DOM"],
+    "strict": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmitOnError": true,
+    "outDir": "./.tmp/sdk-dist",
+    "rootDir": "./src"
+  },
+  "include": ["src/api/**/*.ts", "src/utils/**/*.ts"]
+}

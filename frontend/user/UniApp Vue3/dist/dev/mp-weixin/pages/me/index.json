@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "我的",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "amount-info-bar": "../../components/AmountInfoBar",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}

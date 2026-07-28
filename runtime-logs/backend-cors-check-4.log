@@ -1,0 +1,7 @@
+Serving Laravel with remote test DB on http://127.0.0.1:8015
+DB_DATABASE=super_eggshell_test | LEGACY_DB_DATABASE=super_eggshell
+
+   INFO  Server running on [http://127.0.0.1:8015].  
+
+  Press Ctrl+C to stop the server
+

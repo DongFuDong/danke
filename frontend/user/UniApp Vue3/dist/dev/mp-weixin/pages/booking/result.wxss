@@ -1,0 +1,11 @@
+.result-actions.data-v-32f86e4e {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.result-actions__button.data-v-32f86e4e {
+  min-height: 92rpx;
+  border-radius: 999rpx;
+  font-size: 28rpx;
+  font-weight: 700;
+}

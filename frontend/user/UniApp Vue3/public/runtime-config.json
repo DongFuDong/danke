@@ -1,0 +1,15 @@
+{
+  "appEnv": "development",
+  "appVersion": "0.1.0-dev",
+  "apiVersion": "v1",
+  "analyticsEnabled": false,
+  "releaseChannel": "local",
+  "grayRelease": {
+    "enabled": false,
+    "allowGuests": true,
+    "whitelistUserIds": [],
+    "whitelistMobiles": [],
+    "fallbackUrl": "",
+    "compatNotice": "当前新版本正在灰度中，请从旧版本入口继续访问。"
+  }
+}

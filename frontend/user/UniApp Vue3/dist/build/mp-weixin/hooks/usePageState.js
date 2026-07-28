@@ -1,0 +1,1 @@
+"use strict";const e=require("../common/vendor.js");exports.usePageState=function(){const t=e.ref(!1),r=e.ref(""),u=e.ref(!1);return{loading:e.computed(()=>t.value),error:e.computed(()=>r.value),empty:e.computed(()=>u.value),setLoading(e){t.value=e},setError(e=""){r.value=e},setEmpty(e){u.value=e},reset(){t.value=!1,r.value="",u.value=!1}}};

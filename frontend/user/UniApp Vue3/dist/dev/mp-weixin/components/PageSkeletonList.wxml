@@ -1,0 +1,1 @@
+<view class="skeleton-list data-v-be278f24"><view wx:for="{{a}}" wx:for-item="row" wx:key="a" class="skeleton-card page-panel data-v-be278f24"><view class="skeleton-line skeleton-line--title data-v-be278f24"></view><view class="skeleton-line data-v-be278f24"></view><view class="skeleton-line skeleton-line--short data-v-be278f24"></view></view></view>

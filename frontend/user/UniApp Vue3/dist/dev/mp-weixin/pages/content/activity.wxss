@@ -1,0 +1,22 @@
+.activity-list.data-v-ec5c8c6c {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.activity-summary.data-v-ec5c8c6c {
+  font-size: 24rpx;
+  line-height: 1.7;
+  color: #64748b;
+  white-space: pre-wrap;
+}
+.activity-button.data-v-ec5c8c6c {
+  align-self: flex-start;
+  margin-top: 18rpx;
+  padding: 18rpx 24rpx;
+  border: none;
+  border-radius: 16rpx;
+  background: #0ea5e9;
+  color: #ffffff;
+  font-size: 24rpx;
+  line-height: 1;
+}

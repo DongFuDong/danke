@@ -1,0 +1,12 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "房态看板",
+  "usingComponents": {
+    "board-room-card-panel": "../../components/BoardRoomCard",
+    "device-action-panel": "../../components/DeviceActionPanel",
+    "section-card": "../../components/SectionCard",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

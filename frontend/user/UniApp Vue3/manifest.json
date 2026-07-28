@@ -1,0 +1,21 @@
+{
+  "name": "超级蛋壳用户端",
+  "appid": "__UNI__SUPEREGGSHELL_USER__",
+  "description": "超级蛋壳用户端 UniApp Vue3 工程",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "vueVersion": "3",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "mp-weixin": {
+    "appid": "wx069a01a13c51bf2f",
+    "setting": {
+      "urlCheck": false
+    }
+  },
+  "h5": {
+    "title": "超级蛋壳用户端"
+  }
+}

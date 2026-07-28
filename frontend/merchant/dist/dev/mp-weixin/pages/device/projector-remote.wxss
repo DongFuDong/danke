@@ -1,0 +1,8 @@
+.state-block.data-v-a4b29659 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.state-block__action.data-v-a4b29659 {
+  align-self: flex-start;
+}

@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "门店排行",
+  "usingComponents": {
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

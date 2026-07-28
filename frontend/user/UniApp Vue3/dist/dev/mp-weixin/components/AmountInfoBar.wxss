@@ -1,0 +1,27 @@
+.amount-bar.data-v-a148d4cc {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24rpx;
+  padding: 28rpx 32rpx;
+  background: linear-gradient(135deg, #fffaf3 0%, #fff3df 100%);
+}
+.amount-bar__meta.data-v-a148d4cc {
+  flex: 1;
+}
+.amount-bar__title.data-v-a148d4cc {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: #6a615b;
+}
+.amount-bar__detail.data-v-a148d4cc {
+  margin-top: 10rpx;
+  font-size: 22rpx;
+  color: #64748b;
+}
+.amount-bar__value.data-v-a148d4cc {
+  flex-shrink: 0;
+  font-size: 40rpx;
+  font-weight: 700;
+  color: #ff9800;
+}

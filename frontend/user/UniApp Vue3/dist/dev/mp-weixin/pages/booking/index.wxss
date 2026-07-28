@@ -1,0 +1,196 @@
+.booking-date-panel.data-v-4d1c7071 {
+  margin-bottom: 22rpx;
+  padding: 18rpx;
+}
+.booking-date-panel__list.data-v-4d1c7071 {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 14rpx;
+}
+.booking-date-panel__item.data-v-4d1c7071 {
+  display: flex;
+  min-height: 118rpx;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12rpx;
+  background: #f1f2f4;
+  color: #4b4c50;
+}
+.booking-date-panel__item--active.data-v-4d1c7071 {
+  background: #ff9f0f;
+  color: #ffffff;
+}
+.booking-date-panel__day.data-v-4d1c7071 {
+  font-size: 42rpx;
+  font-weight: 800;
+}
+.booking-date-panel__week.data-v-4d1c7071 {
+  margin-top: 6rpx;
+  font-size: 24rpx;
+}
+.booking-mode.data-v-4d1c7071 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  overflow: hidden;
+  margin-bottom: 18rpx;
+  padding: 0;
+}
+.booking-mode__tab.data-v-4d1c7071 {
+  min-height: 78rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff9a00;
+  font-size: 30rpx;
+  font-weight: 800;
+  border: 2rpx solid #ff9f0f;
+}
+.booking-mode__tab.data-v-4d1c7071:first-child {
+  border-radius: 999rpx 0 0 999rpx;
+}
+.booking-mode__tab.data-v-4d1c7071:last-child {
+  border-radius: 0 999rpx 999rpx 0;
+}
+.booking-mode__tab--active.data-v-4d1c7071 {
+  background: #ff9f0f;
+  color: #ffffff;
+}
+.booking-duration.data-v-4d1c7071,
+.booking-room-strip.data-v-4d1c7071,
+.booking-slot-panel.data-v-4d1c7071 {
+  margin-bottom: 18rpx;
+  padding: 24rpx;
+}
+.booking-section-title.data-v-4d1c7071 {
+  margin-bottom: 20rpx;
+  padding-left: 14rpx;
+  border-left: 8rpx solid #ffb327;
+  color: #171717;
+  font-size: 30rpx;
+  font-weight: 900;
+}
+.booking-duration__list.data-v-4d1c7071 {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14rpx;
+}
+.booking-duration__item.data-v-4d1c7071 {
+  min-height: 90rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2rpx solid #e4e7ee;
+  border-radius: 18rpx;
+  color: #333333;
+  font-size: 28rpx;
+  font-weight: 700;
+  background: #ffffff;
+}
+.booking-duration__item--active.data-v-4d1c7071 {
+  border-color: #ff9f0f;
+  color: #ff9f0f;
+}
+.booking-duration__summary.data-v-4d1c7071 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+  margin-top: 20rpx;
+  padding: 18rpx 20rpx;
+  border: 2rpx solid #eceef2;
+  border-radius: 14rpx;
+  color: #262626;
+  font-size: 28rpx;
+}
+.booking-duration__notice.data-v-4d1c7071 {
+  margin-top: 16rpx;
+  color: #8b8c92;
+  font-size: 23rpx;
+  line-height: 1.6;
+}
+.booking-duration__summary-right.data-v-4d1c7071 {
+  display: flex;
+  align-items: center;
+  gap: 16rpx;
+}
+.booking-duration__step.data-v-4d1c7071 {
+  width: 40rpx;
+  height: 40rpx;
+  border-radius: 50%;
+  background: #ff9f0f;
+  color: #ffffff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.booking-room-strip__active.data-v-4d1c7071 {
+  margin-bottom: 18rpx;
+  color: #8b8079;
+  font-size: 24rpx;
+}
+.booking-room-strip__list.data-v-4d1c7071 {
+  display: inline-flex;
+  gap: 14rpx;
+}
+.booking-room-strip__item.data-v-4d1c7071 {
+  min-width: 160rpx;
+  min-height: 68rpx;
+  padding: 0 20rpx;
+  border-radius: 999rpx;
+  background: #f2f3f5;
+  color: #666666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+.booking-room-strip__item--active.data-v-4d1c7071 {
+  background: #ff9f0f;
+  color: #ffffff;
+}
+.booking-slot-panel__error.data-v-4d1c7071 {
+  color: #ef4444;
+  font-size: 24rpx;
+}
+.booking-bottom-bar.data-v-4d1c7071 {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  overflow: hidden;
+  margin-top: 12rpx;
+  border-radius: 999rpx;
+  background: #303030;
+}
+.booking-bottom-bar__summary.data-v-4d1c7071 {
+  flex: 1;
+  min-width: 0;
+  padding: 18rpx 28rpx;
+  color: #ffffff;
+}
+.booking-bottom-bar__title.data-v-4d1c7071 {
+  color: #ffb327;
+  font-size: 30rpx;
+  font-weight: 800;
+}
+.booking-bottom-bar__time.data-v-4d1c7071 {
+  margin-top: 8rpx;
+  font-size: 24rpx;
+}
+.booking-bottom-bar__button.data-v-4d1c7071 {
+  min-width: 196rpx;
+  min-height: 112rpx;
+  background: #ff9f0f;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 36rpx;
+  font-weight: 800;
+}
+.booking-bottom-bar__button--disabled.data-v-4d1c7071 {
+  background: #c8ccd3;
+}

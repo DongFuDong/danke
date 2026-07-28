@@ -1,0 +1,47 @@
+{
+  "name": "supereggshell-admin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5174",
+    "dev:test": "vite --mode test --host 127.0.0.1 --port 5174",
+    "dev:staging": "vite --mode staging --host 127.0.0.1 --port 5174",
+    "build": "vue-tsc --noEmit -p tsconfig.app.json && vite build",
+    "build:test": "vue-tsc --noEmit -p tsconfig.app.json && vite build --mode test",
+    "build:staging": "vue-tsc --noEmit -p tsconfig.app.json && vite build --mode staging",
+    "build:prod": "vue-tsc --noEmit -p tsconfig.app.json && vite build --mode production",
+    "test": "node --import tsx src/api/http.spec.ts && node --import tsx src/stores/auth.spec.ts",
+    "preview": "vite preview --host 127.0.0.1 --port 4174",
+    "lint": "eslint . --max-warnings=0",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "qa:release": "npm run test && npm run build:test && npm run build:staging && npm run build:prod"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@types/leaflet": "^1.9.21",
+    "axios": "^1.11.0",
+    "element-plus": "^2.10.4",
+    "leaflet": "^1.9.4",
+    "pinia": "^3.0.3",
+    "vue": "^3.5.17",
+    "vue-router": "^4.5.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.29.0",
+    "@types/node": "^22.15.30",
+    "@typescript-eslint/eslint-plugin": "^8.32.1",
+    "@typescript-eslint/parser": "^8.32.1",
+    "@vitejs/plugin-vue": "^6.0.0",
+    "eslint": "^8.57.1",
+    "eslint-config-prettier": "^10.1.5",
+    "eslint-plugin-vue": "^9.33.0",
+    "globals": "^16.2.0",
+    "prettier": "^3.5.3",
+    "tsx": "^4.22.4",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0",
+    "vue-tsc": "^3.0.0"
+  }
+}

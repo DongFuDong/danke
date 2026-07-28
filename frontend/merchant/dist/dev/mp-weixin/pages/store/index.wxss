@@ -1,0 +1,27 @@
+.nav-grid.data-v-10f33383,
+.state-block.data-v-10f33383 {
+  display: grid;
+  gap: 16rpx;
+}
+.nav-grid.data-v-10f33383 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.state-block.data-v-10f33383 {
+  justify-items: start;
+}
+.nav-card.data-v-10f33383 {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 20rpx;
+  text-align: left;
+}
+.nav-card__title.data-v-10f33383 {
+  font-size: 26rpx;
+  font-weight: 600;
+  color: var(--merchant-text);
+}
+.nav-card__desc.data-v-10f33383 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}

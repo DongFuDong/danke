@@ -1,0 +1,12 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "门店资料",
+  "usingComponents": {
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard",
+    "store-module-tabs": "../../components/StoreModuleTabs",
+    "store-subpage-hero": "../../components/StoreSubpageHero",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

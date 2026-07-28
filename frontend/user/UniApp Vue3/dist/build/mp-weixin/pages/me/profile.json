@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "会员资料",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "amount-info-bar": "../../components/AmountInfoBar",
+    "order-status-block": "../../components/OrderStatusBlock",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}

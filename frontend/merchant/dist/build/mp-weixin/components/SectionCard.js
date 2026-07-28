@@ -1,0 +1,1 @@
+"use strict";const t=require("../common/vendor.js"),e=t.defineComponent({__name:"SectionCard",props:{title:{},subtitle:{}},setup(e){const s=t.useSlots();return(e,n)=>t.e({a:t.t(e.title),b:e.subtitle},e.subtitle?{c:t.t(e.subtitle)}:{},{d:t.unref(s).extra},(t.unref(s).extra,{}))}}),s=t._export_sfc(e,[["__scopeId","data-v-aa860528"]]);wx.createComponent(s);

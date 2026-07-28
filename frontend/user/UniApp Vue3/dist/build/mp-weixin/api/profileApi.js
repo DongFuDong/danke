@@ -1,0 +1,1 @@
+"use strict";const e=require("./compat/memberCompat.js"),t=require("./http.js");function r(e){return t.saveCachedUserProfile(e),e}const o={getProfile:(o={})=>t.http.get("/profile",o).then(e.normalizeUserProfile).then(r),updateProfile:(o,i={})=>t.http.put("/profile",e.adaptLegacyProfileUpdatePayload(o),i).then(e.normalizeUserProfile).then(r)};exports.profileApi=o;

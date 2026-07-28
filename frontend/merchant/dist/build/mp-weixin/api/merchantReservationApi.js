@@ -1,0 +1,1 @@
+"use strict";const e=require("./http.js"),r={cancelReservation(r,t={},o={}){const n={...t};return"number"==typeof r||/^\d+$/.test(String(r))?(n.p_id=t.p_id??t.prebook_id??r,n.prebook_id=t.prebook_id??r):n.reservation_no=t.reservation_no??String(r),e.http.post(`/orders/${encodeURIComponent(String(r))}/cancel-reservation`,n,o)}};exports.merchantReservationApi=r;

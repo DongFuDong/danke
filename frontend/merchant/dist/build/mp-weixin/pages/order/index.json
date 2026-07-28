@@ -1,0 +1,12 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "订单",
+  "usingComponents": {
+    "legacy-biz-icon": "../../components/LegacyBizIcon",
+    "merchant-order-card-panel": "../../components/MerchantOrderCard",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

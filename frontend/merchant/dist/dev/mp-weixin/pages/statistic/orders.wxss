@@ -1,0 +1,39 @@
+.status-list.data-v-f8b547ce,
+.state-block.data-v-f8b547ce,
+.chart-list.data-v-f8b547ce {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.state-block__action.data-v-f8b547ce {
+  align-self: flex-start;
+}
+.status-card.data-v-f8b547ce,
+.chart-card.data-v-f8b547ce {
+  display: flex;
+  flex-direction: column;
+  gap: 10rpx;
+  padding: 20rpx;
+}
+.status-card__label.data-v-f8b547ce,
+.chart-card__title.data-v-f8b547ce,
+.point-row__value.data-v-f8b547ce {
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.status-card__value.data-v-f8b547ce,
+.chart-card__summary.data-v-f8b547ce,
+.point-row__label.data-v-f8b547ce {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}
+.point-list.data-v-f8b547ce {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.point-row.data-v-f8b547ce {
+  display: flex;
+  justify-content: space-between;
+  gap: 16rpx;
+}

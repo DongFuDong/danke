@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "员工协同",
+  "usingComponents": {
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

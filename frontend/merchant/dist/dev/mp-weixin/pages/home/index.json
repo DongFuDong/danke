@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "首页",
+  "usingComponents": {
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "store-switch-bar": "../../components/StoreSwitchBar",
+    "workbench-metric-card": "../../components/WorkbenchMetricCard"
+  }
+}

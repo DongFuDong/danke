@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "房间选择",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "room-card": "../../components/RoomCard"
+  }
+}

@@ -1,0 +1,1 @@
+<view class="section-card page-panel data-v-b3ada238"><view class="section-card__head data-v-b3ada238"><text class="section-title data-v-b3ada238">{{a}}</text><text wx:if="{{b}}" class="section-desc data-v-b3ada238">{{c}}</text></view><slot/></view>

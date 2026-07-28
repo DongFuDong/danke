@@ -1,0 +1,1 @@
+<view class="page-panel status-block data-v-6a941959"><view class="status-block__title data-v-6a941959">{{a}}</view><view class="status-block__status data-v-6a941959">{{b}}</view><view wx:if="{{c}}" class="status-block__detail data-v-6a941959">{{d}}</view></view>

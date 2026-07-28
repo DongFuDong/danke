@@ -1,0 +1,1 @@
+"use strict";const e=require("../common/vendor.js"),t=e.defineComponent({__name:"PermissionEmptyState",props:{title:{},description:{}},setup:t=>(t,o)=>({a:e.t(t.title||"暂无权限"),b:e.t(t.description||"当前账号没有访问这个页面或执行该动作的权限。")})}),o=e._export_sfc(t,[["__scopeId","data-v-4a2b3d55"]]);wx.createComponent(o);

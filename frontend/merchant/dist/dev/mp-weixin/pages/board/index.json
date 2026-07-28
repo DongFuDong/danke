@@ -1,0 +1,11 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "房间",
+  "usingComponents": {
+    "board-room-card-panel": "../../components/BoardRoomCard",
+    "device-action-panel": "../../components/DeviceActionPanel",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

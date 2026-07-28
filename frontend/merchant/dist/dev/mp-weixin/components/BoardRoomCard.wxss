@@ -1,0 +1,98 @@
+.room-card.data-v-f33154cd {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  min-height: 248rpx;
+  padding: 24rpx 18rpx 20rpx 26rpx;
+  background: #fff;
+}
+.room-card__stripe.data-v-f33154cd {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 10rpx;
+  z-index: 2;
+}
+.room-card__stripe--success.data-v-f33154cd {
+  background: #2ccf91;
+}
+.room-card__stripe--warning.data-v-f33154cd {
+  background: #7c6cf7;
+}
+.room-card__stripe--danger.data-v-f33154cd {
+  background: #ef6b6c;
+}
+.room-card__stripe--primary.data-v-f33154cd {
+  background: #62a7ff;
+}
+.room-card__watermark.data-v-f33154cd {
+  position: absolute;
+  right: -10rpx;
+  bottom: -10rpx;
+  width: 220rpx;
+  height: 160rpx;
+  opacity: 0.14;
+}
+.room-card__head.data-v-f33154cd {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+  position: relative;
+  z-index: 2;
+}
+.room-card__identity.data-v-f33154cd {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+}
+.room-card__dot.data-v-f33154cd {
+  width: 28rpx;
+  height: 28rpx;
+  border-radius: 50%;
+  background: #d9d9d9;
+}
+.room-card__title-group.data-v-f33154cd {
+  display: flex;
+  align-items: baseline;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+.room-card__name.data-v-f33154cd {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.room-card__category.data-v-f33154cd {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}
+.room-card__meta.data-v-f33154cd {
+  font-size: 24rpx;
+  color: var(--merchant-primary-strong);
+  font-weight: 600;
+  position: relative;
+  z-index: 2;
+}
+.room-card__tags.data-v-f33154cd {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10rpx;
+  position: relative;
+  z-index: 2;
+}
+.room-card__tag.data-v-f33154cd {
+  padding: 8rpx 14rpx;
+  border-radius: 12rpx;
+  background: #ffbe2f;
+  color: #fff;
+  font-size: 20rpx;
+  font-weight: 600;
+}
+.room-card__empty.data-v-f33154cd {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}

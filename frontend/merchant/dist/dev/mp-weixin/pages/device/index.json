@@ -1,0 +1,11 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "设备管理",
+  "usingComponents": {
+    "device-action-panel": "../../components/DeviceActionPanel",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

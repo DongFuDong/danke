@@ -1,0 +1,27 @@
+Serving Laravel with local imported test DB on http://127.0.0.1:8012
+DB_DATABASE=supereggshell_new_test | LEGACY_DB_DATABASE=super_eggshell
+
+   INFO  Server running on [http://127.0.0.1:8012].  
+
+  Press Ctrl+C to stop the server
+
+  2026-06-30 09:38:08 /up .................................................................................. ~ 0.46ms
+  2026-06-30 09:38:08 /api/user/stores ..................................................................... ~ 0.24ms
+  {"message":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'supereggshell_new_test.users' doesn't exist (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: supereggshell_new_test, SQL: select max(`id`) as aggregate from `users`)","context":{"trace_id":"01KWB2TCYMADRAANX5AXT7YSF6","exception":{"class":"Illuminate\\Database\\QueryException","message":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'supereggshell_new_test.users' doesn't exist (Connection: mysql, Host: 127.0.0.1, Port: 3306, Database: supereggshell_new_test, SQL: select max(`id`) as aggregate from `users`)","code":42,"file":"E:\\fudong\\online-code\\supereggshell-new\\backend\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php:838","previous":{"class":"PDOException","message":"SQLSTATE[42S02]: Base table or view not found: 1146 Table 'supereggshell_new_test.users' doesn't exist","code":42,"file":"E:\\fudong\\online-code\\supereggshell-new\\backend\\vendor\\laravel\\framework\\src\\Illuminate\\Database\\Connection.php:420"}}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-06-30T09:38:10.461045+08:00","extra":{"trace_id":"01KWB2TCYMADRAANX5AXT7YSF6"}}
+  2026-06-30 09:38:08 /api/user/reservations ................................................................... ~ 2秒
+  2026-06-30 09:41:41 /api/user/reservations ............................................................. ~ 514.24ms
+  2026-06-30 09:42:15 /api/user/reservations ............................................................. ~ 507.58ms
+  2026-06-30 09:50:31 /api/user/reservations ............................................................. ~ 506.60ms
+  2026-06-30 09:51:49 /api/user/payments ................................................................. ~ 511.13ms
+  2026-06-30 09:52:43 /api/user/orders ..................................................................... ~ 0.91ms
+  2026-06-30 09:52:44 /api/merchant/orders ................................................................. ~ 0.27ms
+  {"message":"未登录或登录已失效","context":{"trace_id":"01KWB3N3K67N8RA6NYY4ANEYBN","exception":{"class":"App\\Shared\\Exceptions\\ApiException","message":"未登录或登录已失效","code":100001,"file":"E:\\fudong\\online-code\\supereggshell-new\\backend\\app\\Modules\\System\\Application\\Services\\AdminAuthService.php:89"}},"level":400,"level_name":"ERROR","channel":"local","datetime":"2026-06-30T09:52:44.142803+08:00","extra":{"trace_id":"01KWB3N3K67N8RA6NYY4ANEYBN"}}
+  2026-06-30 09:52:44 /api/admin/orders .................................................................... ~ 2.40ms
+  2026-06-30 09:52:44 /api/user/orders/ORD-20260630095149QXMYHE ............................................ ~ 1.98ms
+  2026-06-30 09:52:44 /api/merchant/orders/ORD-20260630095149QXMYHE ........................................ ~ 1.11ms
+  2026-06-30 09:59:30 /up .................................................................................. ~ 0.65ms
+  2026-06-30 10:00:29 /api/admin/auth/login .............................................................. ~ 515.10ms
+  2026-06-30 10:00:49 /api/admin/auth/login .............................................................. ~ 506.51ms
+  2026-06-30 10:00:49 /api/admin/auth/login .............................................................. ~ 508.69ms
+  2026-06-30 10:00:50 /api/admin/orders .................................................................... ~ 0.41ms
+  2026-06-30 10:00:50 /api/admin/orders/ORD-20260630095149QXMYHE ......................................... ~ 517.60ms

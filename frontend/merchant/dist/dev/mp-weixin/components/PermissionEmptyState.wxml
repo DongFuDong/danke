@@ -1,0 +1,1 @@
+<view class="empty-card page-panel data-v-d938325d"><view class="empty-card__badge data-v-d938325d">权限受限</view><text class="empty-card__title data-v-d938325d">{{a}}</text><text class="empty-card__desc data-v-d938325d">{{b}}</text></view>

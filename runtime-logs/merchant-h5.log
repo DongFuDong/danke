@@ -1,0 +1,152 @@
+
+> supereggshell-merchant-uniapp-vue3@0.1.0 dev:h5
+> node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p h5
+
+请注意运行模式下，因日志输出、sourcemap 以及未压缩源码等原因，性能和包体积，均不及发行模式。
+vite是按需编译，运行时点击某个未编译页面会先编译后加载，导致显示较慢，发行后无此问题。
+编译器版本：5.07（vue3）
+正在编译中...
+[36m
+  vite v5.2.8[39m[32m dev server running at:
+[39m
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5175[22m/[39m
+
+  [36mready in 3730ms.[39m
+
+[2m18:33:21[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/device/monitor-view.vue[22m
+[2m18:34:59[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/device/monitor-view.vue[22m
+[2m18:36:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m18:37:00[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m18:37:14[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m18:37:36[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m18:38:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m18:44:18[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mmain.ts[22m
+[2m19:44:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m19:47:13[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue[22m
+[2m20:19:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue[22m
+[2m20:19:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m20:19:45[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue[22m
+[2m11:33:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue[22m
+[2m11:33:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue[22m
+[2m11:33:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue[22m
+[2m11:33:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue[22m
+[2m17:24:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/StoreSwitchBar.vue, /src/components/StoreSwitchBar.vue?vue&type=style&index=0&scoped=553c1e97&lang.scss[22m
+[2m17:25:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/StoreSwitchBar.vue, /src/components/StoreSwitchBar.vue?vue&type=style&index=0&scoped=553c1e97&lang.scss[22m
+[2m17:25:45[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/store/switch.vue[22m
+[2m17:26:15[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/store/switch.vue[22m
+[2m17:31:37[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/board/index.vue[22m
+[2m17:32:53[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/pages/board/index.vue[22m
+[2m17:33:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue, /src/pages/board/index.vue?vue&type=style&index=0&scoped=7464bbe9&lang.scss[22m
+[2m17:38:25[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue, /src/pages/board/index.vue?vue&type=style&index=0&scoped=7464bbe9&lang.scss[22m
+[2m17:48:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue, /src/pages/board/index.vue?vue&type=style&index=0&scoped=7464bbe9&lang.scss[22m
+[2m19:19:32[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/app/MerchantPageShell.vue, /src/components/app/MerchantPageShell.vue?vue&type=style&index=0&scoped=8b786955&lang.scss[22m
+[2m19:19:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/auth/login.vue?vue&type=style&index=0&scoped=6c56cc25&lang.scss, /src/pages/auth/login.vue[22m
+[2m19:20:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue, /src/pages/home/index.vue?vue&type=style&index=0&scoped=2c5296db&lang.scss[22m
+[2m19:21:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/me/index.vue?vue&type=style&index=0&scoped=b21a492e&lang.scss, /src/pages/me/index.vue[22m
+[2m19:26:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue, /src/pages/home/index.vue?vue&type=style&index=0&scoped=2c5296db&lang.scss[22m
+[2m19:26:34[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/me/index.vue[22m
+[2m19:26:50[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue, /src/pages/store/index.vue?vue&type=style&index=0&scoped=10f33383&lang.scss[22m
+[2m19:27:22[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/index.vue, /src/pages/device/index.vue?vue&type=style&index=0&scoped=36a27929&lang.scss[22m
+[2m19:27:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/BoardRoomCard.vue?vue&type=style&index=0&scoped=f33154cd&lang.scss, /src/components/BoardRoomCard.vue[22m
+[2m19:28:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/MerchantOrderCard.vue?vue&type=style&index=0&scoped=31f1ab36&lang.scss, /src/components/MerchantOrderCard.vue[22m
+[2m19:28:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/video.vue, /src/pages/device/video.vue?vue&type=style&index=0&scoped=125f34b9&lang.scss[22m
+[2m19:29:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/monitor-view.vue, /src/pages/device/monitor-view.vue?vue&type=style&index=0&scoped=355ac72d&lang.scss[22m
+[2m19:29:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue?vue&type=style&index=0&scoped=a4b7abaf&lang.scss[22m
+[2m19:53:27[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue, /src/pages/order/index.vue?vue&type=style&index=0&scoped=a4b7abaf&lang.scss[22m
+[2m19:56:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue, /src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss[22m
+[2m19:56:42[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue, /src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss[22m
+[2m20:02:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue, /src/pages/store/profile.vue?vue&type=style&index=0&scoped=627b9f83&lang.scss[22m
+[2m20:02:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue, /src/pages/store/business.vue?vue&type=style&index=0&scoped=94d030cc&lang.scss[22m
+[2m20:02:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue, /src/pages/store/rooms.vue?vue&type=style&index=0&scoped=33bb7ca6&lang.scss[22m
+[2m20:02:23[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue, /src/pages/store/pricing.vue?vue&type=style&index=0&scoped=c7f5930f&lang.scss[22m
+[2m20:13:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/SectionCard.vue?vue&type=style&index=0&scoped=b3ada238&lang.scss, /src/components/SectionCard.vue[22m
+[2m20:13:12[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/StoreSwitchBar.vue, /src/components/StoreSwitchBar.vue?vue&type=style&index=0&scoped=553c1e97&lang.scss[22m
+[2m20:13:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/MerchantOrderCard.vue?vue&type=style&index=0&scoped=31f1ab36&lang.scss, /src/components/MerchantOrderCard.vue[22m
+[2m20:13:56[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/BoardRoomCard.vue?vue&type=style&index=0&scoped=f33154cd&lang.scss, /src/components/BoardRoomCard.vue[22m
+[2m20:16:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue, /src/pages/store/index.vue?vue&type=style&index=0&scoped=10f33383&lang.scss[22m
+[2m20:16:31[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue, /src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss[22m
+[2m20:17:59[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue, /src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss[22m
+[2m20:37:46[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/utils/navigation.ts[22m
+[2m20:37:46[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/SectionCard.vue, /src/components/SectionCard.vue?vue&type=style&index=0&scoped=b3ada238&lang.scss[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m20:38:10[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue[22m
+[2m20:39:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss, /src/pages/order/detail.vue[22m
+[2m20:39:17[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss, /src/pages/board/detail.vue[22m
+[2m20:39:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue[22m
+[2m20:39:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m21:06:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue, /src/pages/store/profile.vue?vue&type=style&index=0&scoped=627b9f83&lang.scss[22m
+[2m21:06:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue, /src/pages/store/business.vue?vue&type=style&index=0&scoped=94d030cc&lang.scss[22m
+[2m21:06:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue, /src/pages/store/pricing.vue?vue&type=style&index=0&scoped=c7f5930f&lang.scss[22m
+[2m21:06:28[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue, /src/pages/store/rooms.vue?vue&type=style&index=0&scoped=33bb7ca6&lang.scss[22m
+[2m21:07:53[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/boardState.ts[22m
+[2m21:07:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue, /src/pages/order/index.vue?vue&type=style&index=0&scoped=a4b7abaf&lang.scss[22m
+[2m21:07:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue, /src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss[22m
+[2m21:07:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue, /src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss[22m
+[2m21:19:11[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/utils/navigation.ts[22m
+[2m21:19:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/index.scss, /App.vue?vue&type=style&index=0&lang.scss[22m
+[2m21:19:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/app/MerchantPageShell.vue[22m
+[2m21:21:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue, /src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss[22m
+[2m21:21:02[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue, /src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss[22m
+[2m21:22:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue, /src/pages/store/index.vue?vue&type=style&index=0&scoped=10f33383&lang.scss[22m
+[2m21:22:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue, /src/pages/store/profile.vue?vue&type=style&index=0&scoped=627b9f83&lang.scss[22m
+[2m21:22:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue, /src/pages/store/business.vue?vue&type=style&index=0&scoped=94d030cc&lang.scss[22m
+[2m21:22:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue, /src/pages/store/rooms.vue?vue&type=style&index=0&scoped=33bb7ca6&lang.scss[22m
+[2m21:22:51[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue, /src/pages/store/pricing.vue?vue&type=style&index=0&scoped=c7f5930f&lang.scss[22m
+[2m21:29:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/index.vue, /src/pages/device/index.vue?vue&type=style&index=0&scoped=36a27929&lang.scss[22m
+[2m21:29:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue, /src/pages/home/index.vue?vue&type=style&index=0&scoped=2c5296db&lang.scss[22m
+[2m21:29:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/statistic/index.vue?vue&type=style&index=0&scoped=3e5830cd&lang.scss, /src/pages/statistic/index.vue[22m
+[2m21:29:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/cleaning/index.vue, /src/pages/cleaning/index.vue?vue&type=style&index=0&scoped=21ec5318&lang.scss[22m
+[2m21:29:06[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/wallet/index.vue, /src/pages/wallet/index.vue?vue&type=style&index=0&scoped=9914b066&lang.scss[22m
+[2m21:30:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/public.vue[22m
+[2m21:30:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/access.vue[22m
+[2m21:30:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/video.vue[22m
+[2m21:43:29[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/merchantOrderState.ts[22m
+[2m21:43:29[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/boardState.ts[22m
+[2m21:44:05[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue, /src/pages/order/index.vue?vue&type=style&index=0&scoped=a4b7abaf&lang.scss[22m
+[2m21:44:41[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/boardState.ts[22m
+[2m21:45:24[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue, /src/pages/board/detail.vue?vue&type=style&index=0&scoped=cc53796f&lang.scss[22m
+[2m21:45:57[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue, /src/pages/order/detail.vue?vue&type=style&index=0&scoped=5511cfa9&lang.scss[22m
+[2m21:47:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue[22m
+[2m21:47:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue[22m
+[2m21:47:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m21:47:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue[22m
+[2m21:47:09[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue[22m
+[2m21:51:47[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/walletState.ts[22m
+[2m21:53:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/wallet/ledger.vue, /src/pages/wallet/ledger.vue?vue&type=style&index=0&scoped=2a86689e&lang.scss[22m
+[2m21:53:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/wallet/withdraw-records.vue, /src/pages/wallet/withdraw-records.vue?vue&type=style&index=0&scoped=25b24081&lang.scss[22m
+[2m21:53:43[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/wallet/withdraw.vue, /src/pages/wallet/withdraw.vue?vue&type=style&index=0&scoped=ad113cb7&lang.scss[22m
+[2m21:55:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/statistic/orders.vue, /src/pages/statistic/orders.vue?vue&type=style&index=0&scoped=f8b547ce&lang.scss[22m
+[2m21:55:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/statistic/store-ranking.vue, /src/pages/statistic/store-ranking.vue?vue&type=style&index=0&scoped=e88d9a06&lang.scss[22m
+[2m21:55:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/cleaning/detail.vue, /src/pages/cleaning/detail.vue?vue&type=style&index=0&scoped=f33b8ea3&lang.scss[22m
+[2m21:55:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/me/index.vue[22m
+[2m21:56:22[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/statistic/store-ranking.vue[22m
+[2m21:59:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/cleaning/index.vue[22m
+[2m21:59:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/room-debug.vue, /src/pages/device/room-debug.vue?vue&type=style&index=0&scoped=8b23a16f&lang.scss[22m
+[2m21:59:11[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/projector-remote.vue, /src/pages/device/projector-remote.vue?vue&type=style&index=0&scoped=a4b29659&lang.scss[22m
+[2m22:01:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue[22m
+[2m22:01:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue[22m
+[2m22:01:47[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/device/index.vue[22m
+[2m22:02:07[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue[22m
+[2m09:41:53[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/home/index.vue[22m
+[2m09:52:26[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types/mappers.ts[22m
+[2m09:53:16[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/index.vue[22m
+[2m09:53:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue[22m
+[2m09:54:26[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue, /src/pages/store/business.vue?vue&type=style&index=0&scoped=94d030cc&lang.scss[22m
+[2m09:55:52[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue[22m
+[2m09:56:33[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/index.vue, /src/pages/board/index.vue?vue&type=style&index=0&scoped=7464bbe9&lang.scss[22m
+[2m10:01:37[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/index.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/profile.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/business.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m10:18:39[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/pricing.vue[22m
+[2m10:22:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/order/detail.vue[22m
+[2m10:22:41[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/board/detail.vue[22m
+[2m10:23:48[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/pages/store/rooms.vue[22m
+[2m10:40:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/MerchantOrderCard.vue, /src/components/MerchantOrderCard.vue?vue&type=style&index=0&scoped=31f1ab36&lang.scss[22m
+[2m10:40:03[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/BoardRoomCard.vue, /src/components/BoardRoomCard.vue?vue&type=style&index=0&scoped=f33154cd&lang.scss[22m

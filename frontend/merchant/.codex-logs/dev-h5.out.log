@@ -1,0 +1,29 @@
+
+> supereggshell-merchant-uniapp-vue3@0.1.0 dev:h5
+> node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p h5 --host 127.0.0.1 --port 5176
+
+请注意运行模式下，因日志输出、sourcemap 以及未压缩源码等原因，性能和包体积，均不及发行模式。
+vite是按需编译，运行时点击某个未编译页面会先编译后加载，导致显示较慢，发行后无此问题。
+编译器版本：5.07（vue3）
+正在编译中...
+[36m
+  vite v5.2.8[39m[32m dev server running at:
+[39m
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5176[22m/[39m
+
+  [36mready in 2573ms.[39m
+
+[2m17:15:24[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types/mappers.ts[22m
+[2m17:18:03[22m [36m[1m[vite][22m[39m [32m.env.development changed, restarting server...[39m
+
+欢迎将web站点部署到uniCloud前端网页托管平台，高速、免费、安全、省心，详见：https://uniapp.dcloud.io/uniCloud/hosting
+[2m17:18:03[22m [36m[1m[vite][22m[39m server restarted.
+[2m17:37:11[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types/merchant.ts[22m
+[2m17:47:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/utils/merchantRoutes.ts[22m
+[2m17:47:20[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles/index.scss, /App.vue?vue&type=style&index=0&lang.scss[22m
+[2m17:47:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/utils/storage.ts[22m
+[2m17:47:20[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/utils/merchantPermissions.ts[22m
+[2m17:51:16[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/index.ts[22m
+[2m17:51:16[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/api/index.ts[22m
+[2m17:54:12[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/types/mappers.ts[22m
+[2m17:55:16[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/stores/statisticState.ts[22m

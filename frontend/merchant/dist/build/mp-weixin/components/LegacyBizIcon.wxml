@@ -1,0 +1,1 @@
+<view class="{{['legacy-biz-icon', 'data-v-d0ab5022', d]}}" style="{{e}}"><image wx:if="{{a}}" class="legacy-biz-icon__image data-v-d0ab5022" src="{{b}}" mode="aspectFit"/><text wx:else class="legacy-biz-icon__fallback data-v-d0ab5022">{{c}}</text></view>

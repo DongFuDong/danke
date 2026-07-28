@@ -1,0 +1,8 @@
+{
+  "component": true,
+  "usingComponents": {
+    "page-empty-state": "./PageEmptyState",
+    "page-error-state": "./PageErrorState",
+    "page-skeleton-list": "./PageSkeletonList"
+  }
+}

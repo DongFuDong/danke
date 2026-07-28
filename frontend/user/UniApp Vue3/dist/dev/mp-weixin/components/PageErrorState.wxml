@@ -1,0 +1,1 @@
+<view class="page-panel state-box state-box--error data-v-b0793dc6"><view class="state-box__icon data-v-b0793dc6">!</view><view class="state-box__title data-v-b0793dc6">{{a}}</view><view class="state-box__desc data-v-b0793dc6">{{b}}</view></view>

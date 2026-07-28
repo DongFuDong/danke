@@ -1,0 +1,1 @@
+"use strict";const e=require("../common/vendor.js");exports.useRequestStatus=function(){const r=e.ref(0),t=e.ref("");return{pending:e.computed(()=>r.value>0),lastError:e.computed(()=>t.value),async wrap(e){r.value+=1,t.value="";try{return await e()}catch(a){throw t.value=a instanceof Error?a.message:"请求失败",a}finally{r.value=Math.max(0,r.value-1)}}}};

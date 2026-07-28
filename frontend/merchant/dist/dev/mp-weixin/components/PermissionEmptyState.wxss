@@ -1,0 +1,31 @@
+.empty-card.data-v-d938325d {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding: 40rpx 24rpx;
+  align-items: center;
+  text-align: center;
+  background: linear-gradient(180deg, #fff9f4 0%, #ffffff 100%);
+}
+.empty-card__badge.data-v-d938325d {
+  min-width: 128rpx;
+  min-height: 52rpx;
+  padding: 0 20rpx;
+  border-radius: 999rpx;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--merchant-primary-soft);
+  color: var(--merchant-primary);
+  font-size: 24rpx;
+  font-weight: 700;
+}
+.empty-card__title.data-v-d938325d {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.empty-card__desc.data-v-d938325d {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}

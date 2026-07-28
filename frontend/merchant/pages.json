@@ -1,0 +1,165 @@
+{
+  "pages": [
+    {
+      "path": "pages/auth/login",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "商户登录"
+      }
+    },
+    {
+      "path": "pages/home/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "首页"
+      }
+    },
+    {
+      "path": "pages/board/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "房间"
+      }
+    },
+    {
+      "path": "pages/board/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "房间详情"
+      }
+    },
+    {
+      "path": "pages/order/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "我的订单"
+      }
+    },
+    {
+      "path": "pages/order/detail",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "订单详情"
+      }
+    },
+    {
+      "path": "pages/me/index",
+      "style": {
+        "navigationStyle": "custom",
+        "navigationBarTitleText": "个人中心"
+      }
+    }
+  ],
+  "subPackages": [
+    {
+      "root": "pages/store",
+      "pages": [
+        { "path": "switch", "style": { "navigationStyle": "custom", "navigationBarTitleText": "切换门店" } },
+        { "path": "index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "门店配置" } },
+        { "path": "profile", "style": { "navigationStyle": "custom", "navigationBarTitleText": "门店资料" } },
+        { "path": "business", "style": { "navigationStyle": "custom", "navigationBarTitleText": "营业状态" } },
+        { "path": "rooms", "style": { "navigationStyle": "custom", "navigationBarTitleText": "空间管理" } },
+        { "path": "pricing", "style": { "navigationStyle": "custom", "navigationBarTitleText": "收费规则" } }
+      ]
+    },
+    {
+      "root": "pages/wallet",
+      "pages": [
+        { "path": "index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "余额管理" } },
+        { "path": "withdraw", "style": { "navigationStyle": "custom", "navigationBarTitleText": "提现申请" } },
+        { "path": "ledger", "style": { "navigationStyle": "custom", "navigationBarTitleText": "余额流水" } },
+        { "path": "withdraw-records", "style": { "navigationStyle": "custom", "navigationBarTitleText": "提现记录" } }
+      ]
+    },
+    {
+      "root": "pages/cleaning",
+      "pages": [
+        { "path": "index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "保洁管理" } },
+        { "path": "detail", "style": { "navigationStyle": "custom", "navigationBarTitleText": "保洁详情" } }
+      ]
+    },
+    {
+      "root": "pages/device",
+      "plugins": {
+        "ezplayer": {
+          "version": "1.0.1",
+          "provider": "wxf2b3a0262975d8c2"
+        }
+      },
+      "pages": [
+        { "path": "index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "设备管理" } },
+        { "path": "public", "style": { "navigationStyle": "custom", "navigationBarTitleText": "公共设备" } },
+        { "path": "video", "style": { "navigationStyle": "custom", "navigationBarTitleText": "监控设备" } },
+        { "path": "access", "style": { "navigationStyle": "custom", "navigationBarTitleText": "门锁柜门" } },
+        { "path": "room-debug", "style": { "navigationStyle": "custom", "navigationBarTitleText": "房间调试" } },
+        { "path": "projector-remote", "style": { "navigationStyle": "custom", "navigationBarTitleText": "投影遥控" } },
+        {
+          "path": "monitor-view",
+          "style": {
+            "navigationStyle": "custom",
+            "navigationBarTitleText": "监控查看",
+            "pageOrientation": "auto",
+            "usingComponents": {
+              "ezplayer": "plugin://ezplayer/ezplayer"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "root": "pages/statistic",
+      "pages": [
+        { "path": "index", "style": { "navigationStyle": "custom", "navigationBarTitleText": "流水统计" } },
+        { "path": "orders", "style": { "navigationStyle": "custom", "navigationBarTitleText": "订单统计" } },
+        { "path": "store-ranking", "style": { "navigationStyle": "custom", "navigationBarTitleText": "门店排行" } }
+      ]
+    },
+    {
+      "root": "pages/collab",
+      "pages": [
+        { "path": "staff", "style": { "navigationStyle": "custom", "navigationBarTitleText": "员工协同" } },
+        { "path": "visitors", "style": { "navigationStyle": "custom", "navigationBarTitleText": "顾客管理" } },
+        { "path": "visitor-detail", "style": { "navigationStyle": "custom", "navigationBarTitleText": "顾客详情" } },
+        { "path": "reminders", "style": { "navigationStyle": "custom", "navigationBarTitleText": "协同提醒" } }
+      ]
+    }
+  ],
+  "tabBar": {
+    "color": "#9b9b9b",
+    "selectedColor": "#ff9a1f",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/board/index",
+        "text": "房间",
+        "iconPath": "static/tab/board.png",
+        "selectedIconPath": "static/tab/board-active.png"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "我的订单",
+        "iconPath": "static/tab/order.png",
+        "selectedIconPath": "static/tab/order-active.png"
+      },
+      {
+        "pagePath": "pages/me/index",
+        "text": "个人中心",
+        "iconPath": "static/tab/me.png",
+        "selectedIconPath": "static/tab/me-active.png"
+      }
+    ]
+  },
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "超级蛋壳商户端",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f3f3f3"
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "常见问题",
+  "enablePullDownRefresh": true,
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "page-list-status": "../../components/PageListStatus",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}

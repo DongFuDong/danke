@@ -1,0 +1,14 @@
+"use strict";
+const common_vendor = require("../common/vendor.js");
+require("./merchantSession.js");
+require("./storeContext.js");
+require("./boardState.js");
+require("./merchantOrderState.js");
+require("./storeConfigState.js");
+require("./deviceState.js");
+require("./walletState.js");
+require("./statisticState.js");
+require("./cleaningState.js");
+require("./collabState.js");
+const pinia = common_vendor.createPinia();
+exports.pinia = pinia;

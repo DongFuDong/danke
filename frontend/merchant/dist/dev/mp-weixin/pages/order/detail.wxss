@@ -1,0 +1,112 @@
+.detail-panel.data-v-5511cfa9 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  padding: 24rpx;
+}
+.detail-state.data-v-5511cfa9 {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}
+.title-row.data-v-5511cfa9 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+}
+.title-row__main.data-v-5511cfa9 {
+  font-size: 30rpx;
+  font-weight: 600;
+  color: var(--merchant-text);
+}
+.detail-grid.data-v-5511cfa9 {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.detail-row.data-v-5511cfa9 {
+  display: flex;
+  justify-content: space-between;
+  gap: 24rpx;
+}
+.detail-row__label.data-v-5511cfa9,
+.detail-row__value.data-v-5511cfa9 {
+  font-size: 24rpx;
+}
+.detail-row__label.data-v-5511cfa9 {
+  color: var(--merchant-muted);
+}
+.detail-row__value.data-v-5511cfa9 {
+  color: var(--merchant-text);
+  font-weight: 600;
+}
+.amount-grid.data-v-5511cfa9 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.amount-card.data-v-5511cfa9 {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 20rpx;
+  border-radius: 20rpx;
+  background: #f8fafc;
+}
+.amount-card__label.data-v-5511cfa9 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}
+.amount-card__value.data-v-5511cfa9 {
+  font-size: 28rpx;
+  font-weight: 600;
+}
+.form-row.data-v-5511cfa9 {
+  display: flex;
+  gap: 16rpx;
+}
+.text-input.data-v-5511cfa9 {
+  flex: 1;
+  min-height: 84rpx;
+  padding: 0 24rpx;
+  border: 1rpx solid var(--merchant-border);
+  border-radius: 18rpx;
+  background: #fff;
+  font-size: 24rpx;
+}
+.action-grid.data-v-5511cfa9 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.primary-btn.data-v-5511cfa9,
+.ghost-btn.data-v-5511cfa9 {
+  border-radius: 18rpx;
+  font-size: 24rpx;
+}
+.primary-btn.data-v-5511cfa9 {
+  background: var(--merchant-primary);
+  color: #fff;
+}
+.ghost-btn.data-v-5511cfa9 {
+  background: #fff;
+  border: 1rpx solid var(--merchant-border);
+  color: var(--merchant-text);
+}
+.timeline-row.data-v-5511cfa9 {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 20rpx;
+  border-radius: 18rpx;
+  background: #f8fafc;
+}
+.timeline-row__title.data-v-5511cfa9 {
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.timeline-row__meta.data-v-5511cfa9,
+.timeline-row__note.data-v-5511cfa9 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}

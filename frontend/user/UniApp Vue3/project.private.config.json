@@ -1,0 +1,15 @@
+{
+  "libVersion": "3.15.2",
+  "projectname": "user",
+  "miniprogramRoot": "dist/dev/mp-weixin/",
+  "setting": {
+    "urlCheck": false,
+    "coverView": true,
+    "compileHotReLoad": false,
+    "useApiHook": false,
+    "useStaticServer": false,
+    "checkInvalidKey": true,
+    "ignoreDevUnusedFiles": true,
+    "bigPackageSizeSupport": true
+  }
+}

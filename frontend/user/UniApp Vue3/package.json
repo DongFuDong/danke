@@ -1,0 +1,39 @@
+{
+  "name": "supereggshell-user-uniapp-vue3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev:h5": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p h5",
+    "dev:mp-weixin": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p mp-weixin",
+    "dev:mp-weixin:test": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p mp-weixin --mode test",
+    "build:h5": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p h5",
+    "build:mp-weixin": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p mp-weixin",
+    "build:mp-weixin:test": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p mp-weixin --mode test",
+    "build:h5:test": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p h5 --mode test",
+    "build:h5:staging": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p h5 --mode staging",
+    "build:h5:prod": "node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js build -p h5 --mode production",
+    "typecheck": "node ./node_modules/vue-tsc/bin/vue-tsc.js --noEmit -p tsconfig.json",
+    "test": "npm run test:api && npm run test:compat && npm run test:stores",
+    "test:api": "node --import tsx src/api/http.spec.ts && node --import tsx src/api/sdk.spec.ts && node --import tsx src/api/bookingApi.spec.ts",
+    "test:compat": "node --import tsx src/api/compat/memberCompat.spec.ts && node --import tsx src/api/compat/bookingCompat.spec.ts && node --import tsx src/api/compat/storeRoomCompat.spec.ts",
+    "test:stores": "node --import tsx src/stores/store.spec.ts",
+    "qa:release": "npm run typecheck && npm run test && npm run build:h5:test && npm run build:h5:staging && npm run build:h5:prod"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5000720260410001",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5000720260410001",
+    "pinia": "2.1.7",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "^3.4.28",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5000720260410001",
+    "@types/node": "^24.0.3",
+    "sass": "^1.89.2",
+    "tsx": "^4.20.3",
+    "typescript": "^5.8.3",
+    "vite": "5.2.8",
+    "vue-tsc": "^2.2.12"
+  }
+}

@@ -1,0 +1,61 @@
+.summary-strip.data-v-7464bbe9 {
+  padding: 26rpx 18rpx;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12rpx;
+}
+.summary-strip__item.data-v-7464bbe9 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10rpx;
+  padding: 8rpx;
+}
+.summary-strip__label.data-v-7464bbe9 {
+  font-size: 22rpx;
+  color: #8d8d8d;
+}
+.summary-strip__value.data-v-7464bbe9 {
+  font-size: 60rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.category-strip.data-v-7464bbe9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18rpx;
+  padding: 0 6rpx;
+  color: #8b8b8b;
+  font-size: 24rpx;
+  font-weight: 700;
+}
+.category-strip__item--active.data-v-7464bbe9 {
+  color: var(--merchant-text-strong);
+}
+.chip-list.data-v-7464bbe9 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14rpx;
+}
+.chip.data-v-7464bbe9 {
+  padding: 14rpx 22rpx;
+  border-radius: 999rpx;
+  background: #f2f2f2;
+  color: #8b857c;
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.chip--active.data-v-7464bbe9 {
+  background: linear-gradient(180deg, #ffcb4d 0%, #ffb321 100%);
+  color: #fff;
+}
+.card-grid.data-v-7464bbe9 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18rpx;
+}
+.state-panel.data-v-7464bbe9 {
+  padding: 24rpx;
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}

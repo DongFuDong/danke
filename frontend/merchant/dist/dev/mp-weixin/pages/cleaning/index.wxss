@@ -1,0 +1,132 @@
+.search-panel.data-v-21ec5318 {
+  padding: 24rpx;
+  display: flex;
+  align-items: center;
+  gap: 18rpx;
+}
+.search-box.data-v-21ec5318 {
+  flex: 1;
+  min-height: 92rpx;
+  padding: 0 28rpx;
+  border-radius: 999rpx;
+  border: 1rpx solid var(--merchant-line);
+  background: #f7f4ef;
+  display: flex;
+  align-items: center;
+}
+.search-box__input.data-v-21ec5318 {
+  width: 100%;
+  font-size: 28rpx;
+}
+.search-panel__plus.data-v-21ec5318 {
+  width: 76rpx;
+  height: 76rpx;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffcb4d 0%, #ffb321 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48rpx;
+  line-height: 1;
+}
+.summary-grid.data-v-21ec5318 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18rpx;
+}
+.summary-card.data-v-21ec5318 {
+  padding: 22rpx 16rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10rpx;
+}
+.summary-card__label.data-v-21ec5318 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}
+.summary-card__value.data-v-21ec5318 {
+  font-size: 40rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.tabs.data-v-21ec5318 {
+  padding: 22rpx;
+}
+.tabs__row.data-v-21ec5318 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18rpx;
+}
+.tabs__item.data-v-21ec5318 {
+  min-height: 72rpx;
+  border-radius: 999rpx;
+  background: #f1efec;
+  color: #9c968e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26rpx;
+  font-weight: 700;
+}
+.tabs__item--active.data-v-21ec5318 {
+  background: linear-gradient(180deg, #ffcb4d 0%, #ffb321 100%);
+  color: #fff;
+}
+.task-list.data-v-21ec5318,
+.state-block.data-v-21ec5318 {
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+.task-card.data-v-21ec5318 {
+  padding: 24rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+}
+.task-card__head.data-v-21ec5318 {
+  display: flex;
+  gap: 18rpx;
+}
+.task-card__avatar.data-v-21ec5318 {
+  width: 88rpx;
+  height: 88rpx;
+  border-radius: 50%;
+  background: linear-gradient(180deg, #ffcb4d 0%, #ffb321 100%);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34rpx;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.task-card__identity.data-v-21ec5318 {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.task-card__title-row.data-v-21ec5318 {
+  display: flex;
+  align-items: center;
+  gap: 12rpx;
+  flex-wrap: wrap;
+}
+.task-card__title.data-v-21ec5318 {
+  font-size: 34rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.task-card__meta.data-v-21ec5318 {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}
+.task-card__detail.data-v-21ec5318 {
+  align-self: flex-start;
+}
+.state-block__action.data-v-21ec5318 {
+  align-self: flex-start;
+}

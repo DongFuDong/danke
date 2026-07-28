@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.sdk.json",
+  "compilerOptions": {
+    "target": "ES2020",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2020", "DOM"],
+    "jsx": "preserve",
+    "types": ["@dcloudio/types", "node"],
+    "baseUrl": ".",
+    "rootDir": ".",
+    "paths": {
+      "@/*": ["./src/*"]
+    },
+    "allowSyntheticDefaultImports": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "noEmit": true
+  },
+  "include": ["env.d.ts", "main.ts", "App.vue", "pages.json", "manifest.json", "src/**/*.ts", "src/**/*.vue"],
+  "exclude": ["dist", "node_modules", ".tmp"]
+}

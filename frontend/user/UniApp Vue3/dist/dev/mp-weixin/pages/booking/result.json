@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "支付结果",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "order-status-block": "../../components/OrderStatusBlock",
+    "page-error-state": "../../components/PageErrorState"
+  }
+}

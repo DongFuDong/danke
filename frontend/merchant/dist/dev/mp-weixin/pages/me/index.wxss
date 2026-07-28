@@ -1,0 +1,29 @@
+.balance-card.data-v-b21a492e {
+  min-height: 220rpx;
+  padding: 30rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20rpx;
+}
+.balance-card__title.data-v-b21a492e {
+  font-size: 44rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.balance-card__amount.data-v-b21a492e {
+  font-size: 78rpx;
+  font-weight: 700;
+  color: var(--merchant-primary-strong);
+}
+.action-column.data-v-b21a492e {
+  padding: 18rpx 0 8rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 18rpx;
+  align-items: center;
+}
+.action-column__button.data-v-b21a492e {
+  width: 72%;
+}

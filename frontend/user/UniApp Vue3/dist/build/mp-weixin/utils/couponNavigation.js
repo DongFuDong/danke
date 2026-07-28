@@ -1,0 +1,1 @@
+"use strict";const e=require("./appRoutes.js"),o=require("./navigation.js"),t=require("./storage.js"),r="supereggshell-user-coupon-tab";exports.COUPON_TAB_STORAGE_KEY=r,exports.openCouponTab=function(s){t.writeStorage(r,s),o.navigateTo(`${e.USER_APP_ROUTES.meCoupons}?tab=${encodeURIComponent(s)}`)};

@@ -1,0 +1,37 @@
+.order-card.data-v-31f1ab36 {
+  display: flex;
+  flex-direction: column;
+  gap: 14rpx;
+  padding: 24rpx;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.98) 0%, rgba(255, 250, 245, 0.98) 100%);
+}
+.order-card__head.data-v-31f1ab36,
+.order-card__foot.data-v-31f1ab36 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16rpx;
+}
+.order-card__no.data-v-31f1ab36,
+.order-card__amount.data-v-31f1ab36 {
+  font-size: 30rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.order-card__meta.data-v-31f1ab36,
+.order-card__time.data-v-31f1ab36 {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}
+.order-card__tags.data-v-31f1ab36 {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12rpx;
+}
+.order-card__tag.data-v-31f1ab36 {
+  font-size: 22rpx;
+  padding: 8rpx 16rpx;
+  border-radius: 999rpx;
+  background: var(--merchant-primary-soft);
+  color: var(--merchant-primary);
+}

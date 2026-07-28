@@ -1,0 +1,21 @@
+{
+  "name": "超级蛋壳商户端",
+  "appid": "__UNI__SUPEREGGSHELL_MERCHANT__",
+  "description": "超级蛋壳商户端 UniApp Vue3 工程",
+  "versionName": "0.1.0",
+  "versionCode": "1",
+  "vueVersion": "3",
+  "transformPx": false,
+  "app-plus": {
+    "usingComponents": true
+  },
+  "mp-weixin": {
+    "appid": "wx31ea830b030322b0",
+    "setting": {
+      "urlCheck": false
+    }
+  },
+  "h5": {
+    "title": "超级蛋壳商户端"
+  }
+}

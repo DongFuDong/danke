@@ -1,0 +1,97 @@
+.renewal-card.data-v-d256289a,
+.renewal-section.data-v-d256289a {
+  margin-bottom: 18rpx;
+  padding: 26rpx 24rpx;
+}
+.renewal-card__title.data-v-d256289a {
+  color: #231815;
+  font-size: 36rpx;
+  font-weight: 900;
+}
+.renewal-card__meta.data-v-d256289a,
+.renewal-card__time.data-v-d256289a {
+  margin-top: 12rpx;
+  color: #8b8c92;
+  font-size: 26rpx;
+}
+.renewal-section__title.data-v-d256289a {
+  margin-bottom: 22rpx;
+  padding-left: 14rpx;
+  border-left: 8rpx solid #ffb327;
+  color: #231815;
+  font-size: 32rpx;
+  font-weight: 900;
+}
+.duration-grid.data-v-d256289a {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.duration-grid__item.data-v-d256289a {
+  min-height: 90rpx;
+  border: 2rpx solid #e4e7ee;
+  border-radius: 18rpx;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #333333;
+  font-size: 28rpx;
+  font-weight: 800;
+  background: #ffffff;
+}
+.duration-grid__item--active.data-v-d256289a {
+  border-color: #ff9f0f;
+  background: #fff7e6;
+  color: #ff9f0f;
+}
+.pay-channels.data-v-d256289a {
+  display: flex;
+  gap: 16rpx;
+}
+.pay-channel.data-v-d256289a {
+  flex: 1;
+  min-height: 84rpx;
+  border: 1rpx solid #f1ebe2;
+  border-radius: 22rpx;
+  background: #ffffff;
+  color: #5f5953;
+  font-size: 28rpx;
+  font-weight: 700;
+}
+.pay-channel--active.data-v-d256289a {
+  border-color: #ffb327;
+  background: #fff2dd;
+  color: #ff9800;
+}
+.renewal-footer.data-v-d256289a {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+  padding: 28rpx 8rpx 12rpx;
+  background: linear-gradient(180deg, rgba(246, 243, 240, 0) 0%, #f6f3f0 18%, #f6f3f0 100%);
+}
+.renewal-footer__amount.data-v-d256289a {
+  color: #ff9800;
+  font-size: 32rpx;
+  font-weight: 900;
+}
+.renewal-footer__duration.data-v-d256289a {
+  margin-top: 8rpx;
+  color: #8b8079;
+  font-size: 24rpx;
+}
+.renewal-footer__actions.data-v-d256289a {
+  display: flex;
+  gap: 14rpx;
+}
+.renewal-footer__button.data-v-d256289a {
+  min-width: 180rpx;
+  min-height: 88rpx;
+  padding: 0 26rpx;
+  border-radius: 999rpx;
+  font-size: 28rpx;
+  font-weight: 800;
+}

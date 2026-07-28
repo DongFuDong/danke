@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "预约下单",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "time-slot-bar": "../../components/TimeSlotBar"
+  }
+}

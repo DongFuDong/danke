@@ -1,0 +1,28 @@
+.list-stack.data-v-5bb5049e {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.visitor-meta.data-v-5bb5049e {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+.visitor-count.data-v-5bb5049e,
+.visitor-created.data-v-5bb5049e {
+  font-size: 24rpx;
+  color: #475569;
+}
+.visitor-created.data-v-5bb5049e {
+  margin-top: 12rpx;
+}
+.visitor-action.data-v-5bb5049e {
+  margin-top: 16rpx;
+  min-height: 64rpx;
+  padding: 0 20rpx;
+  border-radius: 16rpx;
+  background: #0f172a;
+  color: #ffffff;
+  font-size: 22rpx;
+}

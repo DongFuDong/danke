@@ -1,0 +1,108 @@
+{
+  "pages": [
+    "pages/auth/login",
+    "pages/home/index",
+    "pages/board/index",
+    "pages/board/detail",
+    "pages/order/index",
+    "pages/order/detail",
+    "pages/me/index"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/store",
+      "pages": [
+        "switch",
+        "index",
+        "profile",
+        "business",
+        "rooms",
+        "pricing"
+      ]
+    },
+    {
+      "root": "pages/wallet",
+      "pages": [
+        "index",
+        "withdraw",
+        "ledger",
+        "withdraw-records"
+      ]
+    },
+    {
+      "root": "pages/cleaning",
+      "pages": [
+        "index",
+        "detail"
+      ]
+    },
+    {
+      "root": "pages/device",
+      "pages": [
+        "index",
+        "public",
+        "video",
+        "access",
+        "room-debug",
+        "projector-remote",
+        "monitor-view"
+      ]
+    },
+    {
+      "root": "pages/statistic",
+      "pages": [
+        "index",
+        "orders",
+        "store-ranking"
+      ]
+    },
+    {
+      "root": "pages/collab",
+      "pages": [
+        "staff",
+        "visitors",
+        "visitor-detail",
+        "reminders"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "超级蛋壳商户端",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f3f3f3"
+  },
+  "tabBar": {
+    "color": "#9b9b9b",
+    "selectedColor": "#ff9a1f",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页",
+        "iconPath": "static/tab/home.png",
+        "selectedIconPath": "static/tab/home-active.png"
+      },
+      {
+        "pagePath": "pages/board/index",
+        "text": "房间",
+        "iconPath": "static/tab/board.png",
+        "selectedIconPath": "static/tab/board-active.png"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "我的订单",
+        "iconPath": "static/tab/order.png",
+        "selectedIconPath": "static/tab/order-active.png"
+      },
+      {
+        "pagePath": "pages/me/index",
+        "text": "个人中心",
+        "iconPath": "static/tab/me.png",
+        "selectedIconPath": "static/tab/me-active.png"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

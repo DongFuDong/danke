@@ -1,0 +1,38 @@
+.wallet-summary.data-v-ad113cb7 {
+  padding: 28rpx 24rpx 32rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+  align-items: center;
+}
+.wallet-summary__title.data-v-ad113cb7 {
+  font-size: 34rpx;
+  font-weight: 700;
+}
+.wallet-summary__amount.data-v-ad113cb7 {
+  font-size: 80rpx;
+  font-weight: 700;
+  color: var(--merchant-primary);
+}
+.wallet-summary__meta.data-v-ad113cb7 {
+  font-size: 24rpx;
+  color: var(--merchant-muted);
+}
+.form-list.data-v-ad113cb7 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.form-item.data-v-ad113cb7 {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.form-item__label.data-v-ad113cb7 {
+  font-size: 24rpx;
+  color: var(--merchant-text-strong);
+  font-weight: 600;
+}
+.submit-btn.data-v-ad113cb7 {
+  margin-top: 10rpx;
+}

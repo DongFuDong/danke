@@ -1,0 +1,1 @@
+<view class="page-panel state-box data-v-de3ba95b"><view class="state-box__icon data-v-de3ba95b">空</view><view class="state-box__title data-v-de3ba95b">{{a}}</view><view class="state-box__desc data-v-de3ba95b">{{b}}</view></view>

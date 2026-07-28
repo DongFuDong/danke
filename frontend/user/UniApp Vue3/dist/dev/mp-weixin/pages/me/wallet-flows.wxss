@@ -1,0 +1,25 @@
+.list-stack.data-v-17d388ee {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+.flow-meta.data-v-17d388ee {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16rpx;
+}
+.flow-amount.data-v-17d388ee {
+  font-size: 28rpx;
+  font-weight: 600;
+  color: #0f172a;
+}
+.page-button.data-v-17d388ee {
+  padding: 18rpx 24rpx;
+  border: none;
+  border-radius: 16rpx;
+  background: #0ea5e9;
+  color: #ffffff;
+  font-size: 24rpx;
+  line-height: 1;
+}

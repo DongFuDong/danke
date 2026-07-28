@@ -1,0 +1,34 @@
+.ranking-list.data-v-e88d9a06,
+.state-block.data-v-e88d9a06 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.ranking-row.data-v-e88d9a06 {
+  display: grid;
+  grid-template-columns: 72rpx minmax(0, 1fr) auto;
+  gap: 16rpx;
+  align-items: center;
+  padding: 20rpx;
+}
+.ranking-row__body.data-v-e88d9a06 {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.ranking-row__index.data-v-e88d9a06,
+.ranking-row__value.data-v-e88d9a06 {
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.ranking-row__name.data-v-e88d9a06 {
+  font-size: 24rpx;
+  color: var(--merchant-text);
+}
+.ranking-row__detail.data-v-e88d9a06 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}
+.state-block__action.data-v-e88d9a06 {
+  align-self: flex-start;
+}

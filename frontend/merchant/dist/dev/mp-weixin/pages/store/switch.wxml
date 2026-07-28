@@ -1,0 +1,1 @@
+<merchant-page-shell wx:if="{{c}}" u-s="{{['d']}}" u-i="be3797a0-0" bind:__l="__l" u-p="{{c}}"><store-switch-bar wx:if="{{b}}" bindselect="{{a}}" u-i="be3797a0-1,be3797a0-0" bind:__l="__l" u-p="{{b}}"/></merchant-page-shell>

@@ -1,0 +1,10 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "我的订单",
+  "usingComponents": {
+    "merchant-order-card-panel": "../../components/MerchantOrderCard",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "store-switch-bar": "../../components/StoreSwitchBar"
+  }
+}

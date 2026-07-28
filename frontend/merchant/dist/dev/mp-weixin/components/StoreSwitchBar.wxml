@@ -1,0 +1,1 @@
+<view class="switch-wrap data-v-553c1e97"><view class="switch-head data-v-553c1e97"><view class="switch-meta data-v-553c1e97"><view class="soft-pill store-status-pill data-v-553c1e97">营业中</view><text class="switch-title data-v-553c1e97">{{a}}</text></view><text class="switch-link data-v-553c1e97" bindtap="{{b}}">切换门店</text></view></view>

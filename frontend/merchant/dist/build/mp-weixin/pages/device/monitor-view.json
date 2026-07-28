@@ -1,0 +1,11 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "监控查看",
+  "usingComponents": {
+    "device-action-panel": "../../components/DeviceActionPanel",
+    "merchant-page-shell": "../../components/app/MerchantPageShell",
+    "legacy-biz-icon": "../../components/LegacyBizIcon",
+    "permission-empty-state": "../../components/PermissionEmptyState",
+    "section-card": "../../components/SectionCard"
+  }
+}

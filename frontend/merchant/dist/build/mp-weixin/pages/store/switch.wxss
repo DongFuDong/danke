@@ -1,0 +1,1 @@
+.switch-page-intro.data-v-ffcd59de{display:flex;flex-direction:column;gap:8rpx;padding:24rpx}.switch-page-intro__title.data-v-ffcd59de{font-size:32rpx;font-weight:700;color:var(--merchant-text-strong)}.switch-page-intro__meta.data-v-ffcd59de{font-size:24rpx;color:var(--merchant-muted)}.switch-page-loading.data-v-ffcd59de{padding:24rpx;font-size:24rpx;color:var(--merchant-muted)}

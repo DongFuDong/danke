@@ -1,0 +1,24 @@
+.flow-list.data-v-25b24081,
+.state-block.data-v-25b24081 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.flow-card.data-v-25b24081 {
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+  padding: 20rpx;
+}
+.flow-card__title.data-v-25b24081,
+.flow-card__amount.data-v-25b24081 {
+  font-size: 24rpx;
+  font-weight: 600;
+}
+.flow-card__meta.data-v-25b24081 {
+  font-size: 22rpx;
+  color: var(--merchant-muted);
+}
+.state-block__action.data-v-25b24081 {
+  align-self: flex-start;
+}

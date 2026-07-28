@@ -1,0 +1,1 @@
+<view class="{{['page-panel', 'section-card', 'data-v-6b8e043b', d && 'section-card--compact']}}"><view class="section-card__header data-v-6b8e043b"><view class="section-card__title data-v-6b8e043b">{{a}}</view><view wx:if="{{b}}" class="section-card__description data-v-6b8e043b">{{c}}</view></view><slot/></view>

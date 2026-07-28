@@ -1,0 +1,34 @@
+.slot-list.data-v-ebea6f33 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.slot-item.data-v-ebea6f33 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 132rpx;
+  padding: 16rpx 12rpx;
+  border-radius: 16rpx;
+  background: #fff5e3;
+  color: #ff9800;
+  text-align: center;
+}
+.slot-item--active.data-v-ebea6f33 {
+  background: #ff9f0f;
+  color: #ffffff;
+}
+.slot-item--disabled.data-v-ebea6f33 {
+  background: #eff0f2;
+  color: #9ca3af;
+}
+.slot-item__label.data-v-ebea6f33 {
+  font-size: 30rpx;
+  font-weight: 800;
+}
+.slot-item__status.data-v-ebea6f33,
+.slot-item__extra.data-v-ebea6f33 {
+  margin-top: 8rpx;
+  font-size: 22rpx;
+}

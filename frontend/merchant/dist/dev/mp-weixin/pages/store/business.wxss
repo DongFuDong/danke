@@ -1,0 +1,32 @@
+.form-list.data-v-94d030cc,
+.state-block.data-v-94d030cc {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.state-block__action.data-v-94d030cc {
+  align-self: flex-start;
+}
+.form-item.data-v-94d030cc {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.form-item__label.data-v-94d030cc {
+  font-size: 24rpx;
+  color: var(--merchant-text);
+}
+.time-row.data-v-94d030cc {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.action-row.data-v-94d030cc {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16rpx;
+}
+.text-input--picker.data-v-94d030cc {
+  display: flex;
+  align-items: center;
+}

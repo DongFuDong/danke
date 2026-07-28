@@ -1,0 +1,7 @@
+{
+  "navigationStyle": "custom",
+  "navigationBarTitleText": "商户登录",
+  "usingComponents": {
+    "merchant-page-shell": "../../components/app/MerchantPageShell"
+  }
+}

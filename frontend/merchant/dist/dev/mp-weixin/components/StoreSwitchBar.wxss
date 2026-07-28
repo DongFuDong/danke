@@ -1,0 +1,35 @@
+.switch-wrap.data-v-553c1e97 {
+  display: flex;
+  flex-direction: column;
+  gap: 12rpx;
+}
+.switch-head.data-v-553c1e97 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20rpx;
+}
+.switch-meta.data-v-553c1e97 {
+  display: flex;
+  align-items: center;
+  gap: 14rpx;
+  min-width: 0;
+}
+.store-status-pill.data-v-553c1e97 {
+  min-width: 94rpx;
+  min-height: 44rpx;
+  font-size: 22rpx;
+  flex-shrink: 0;
+}
+.switch-title.data-v-553c1e97 {
+  min-width: 0;
+  font-size: 22rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+}
+.switch-link.data-v-553c1e97 {
+  font-size: 18rpx;
+  font-weight: 700;
+  color: var(--merchant-text-strong);
+  flex-shrink: 0;
+}

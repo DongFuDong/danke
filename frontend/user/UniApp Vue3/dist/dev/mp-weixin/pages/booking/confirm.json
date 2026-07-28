@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "确认下单",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "page-empty-state": "../../components/PageEmptyState",
+    "page-error-state": "../../components/PageErrorState",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}

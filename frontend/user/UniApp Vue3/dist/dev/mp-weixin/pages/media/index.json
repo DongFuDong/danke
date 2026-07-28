@@ -1,0 +1,7 @@
+{
+  "navigationBarTitleText": "分享访客",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}

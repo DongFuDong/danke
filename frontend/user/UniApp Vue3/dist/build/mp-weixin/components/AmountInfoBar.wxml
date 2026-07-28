@@ -1,0 +1,1 @@
+<view class="page-panel amount-bar data-v-f4feb7f0"><view class="amount-bar__meta data-v-f4feb7f0"><view class="amount-bar__title data-v-f4feb7f0">{{a}}</view><view wx:if="{{b}}" class="amount-bar__detail data-v-f4feb7f0">{{c}}</view></view><view class="amount-bar__value data-v-f4feb7f0">{{d}}</view></view>

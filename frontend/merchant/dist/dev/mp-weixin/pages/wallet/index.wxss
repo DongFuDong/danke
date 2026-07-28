@@ -1,0 +1,71 @@
+.balance-card.data-v-9914b066 {
+  min-height: 220rpx;
+  padding: 30rpx 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16rpx;
+}
+.balance-card__title.data-v-9914b066 {
+  font-size: 44rpx;
+  font-weight: 700;
+}
+.balance-card__amount.data-v-9914b066 {
+  font-size: 78rpx;
+  font-weight: 700;
+  color: var(--merchant-primary);
+}
+.balance-card__sub.data-v-9914b066 {
+  font-size: 26rpx;
+  color: #666666;
+}
+.summary-grid.data-v-9914b066 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18rpx;
+}
+.summary-item.data-v-9914b066 {
+  padding: 20rpx;
+  display: flex;
+  flex-direction: column;
+  gap: 8rpx;
+}
+.summary-item__label.data-v-9914b066 {
+  font-size: 22rpx;
+  color: #888888;
+}
+.summary-item__value.data-v-9914b066 {
+  font-size: 28rpx;
+  font-weight: 700;
+}
+.ledger-table.data-v-9914b066 {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+.ledger-table__head.data-v-9914b066,
+.ledger-table__row.data-v-9914b066 {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 16rpx;
+  padding: 18rpx 0;
+  font-size: 22rpx;
+}
+.ledger-table__head.data-v-9914b066 {
+  color: var(--merchant-muted);
+  font-weight: 600;
+}
+.ledger-table__row.data-v-9914b066 {
+  border-top: 1rpx solid var(--merchant-line);
+  color: var(--merchant-text-strong);
+}
+.ledger-table__amount.data-v-9914b066 {
+  color: var(--merchant-primary);
+  font-weight: 700;
+}
+.action-grid.data-v-9914b066 {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18rpx;
+}

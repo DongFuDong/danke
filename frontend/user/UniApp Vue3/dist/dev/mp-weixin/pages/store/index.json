@@ -1,0 +1,8 @@
+{
+  "navigationBarTitleText": "门店选择",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "page-error-state": "../../components/PageErrorState",
+    "store-card": "../../components/StoreCard"
+  }
+}

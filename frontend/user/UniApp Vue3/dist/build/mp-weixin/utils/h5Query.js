@@ -1,0 +1,1 @@
+"use strict";exports.readH5QueryValue=function(r){const n=function(){var r;if("undefined"==typeof globalThis||!(null==(r=globalThis.location)?void 0:r.search))return null;try{return new URLSearchParams(globalThis.location.search)}catch{return null}}();return((null==n?void 0:n.get(r))||"").trim()};

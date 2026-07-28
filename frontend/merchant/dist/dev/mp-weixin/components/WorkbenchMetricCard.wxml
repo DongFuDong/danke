@@ -1,0 +1,1 @@
+<view class="{{['metric-card', 'page-panel', 'data-v-ee3cdd6a', f]}}"><view class="metric-card__head data-v-ee3cdd6a"><text class="metric-title data-v-ee3cdd6a">{{a}}</text><text wx:if="{{b}}" class="metric-trend data-v-ee3cdd6a">{{c}}</text></view><text class="metric-value data-v-ee3cdd6a">{{d}}</text><text class="metric-subtitle data-v-ee3cdd6a">{{e}}</text></view>

@@ -1,0 +1,78 @@
+{
+  "pages": [
+    "pages/home/index",
+    "pages/store/index",
+    "pages/store/detail",
+    "pages/order/index",
+    "pages/order/detail",
+    "pages/order/renewal",
+    "pages/me/index",
+    "pages/me/profile",
+    "pages/me/coupons",
+    "pages/me/member-cards",
+    "pages/me/wallet-flows",
+    "pages/me/points-flows",
+    "pages/me/recharge",
+    "pages/me/recharge-orders",
+    "pages/me/benefit-orders",
+    "pages/auth/login"
+  ],
+  "subPackages": [
+    {
+      "root": "pages/booking",
+      "pages": [
+        "index",
+        "confirm",
+        "result"
+      ]
+    },
+    {
+      "root": "pages/content",
+      "pages": [
+        "index",
+        "article",
+        "activity",
+        "faq",
+        "messages"
+      ]
+    },
+    {
+      "root": "pages/media",
+      "pages": [
+        "index",
+        "share-visitors"
+      ]
+    }
+  ],
+  "window": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "超级蛋壳",
+    "navigationBarBackgroundColor": "#ffffff",
+    "backgroundColor": "#f7f7f7"
+  },
+  "tabBar": {
+    "color": "#97a6c0",
+    "selectedColor": "#ff9800",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/home/index",
+        "text": "首页"
+      },
+      {
+        "pagePath": "pages/me/coupons",
+        "text": "卡券"
+      },
+      {
+        "pagePath": "pages/order/index",
+        "text": "订单"
+      },
+      {
+        "pagePath": "pages/me/index",
+        "text": "我的"
+      }
+    ]
+  },
+  "usingComponents": {}
+}

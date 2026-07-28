@@ -1,0 +1,36 @@
+
+> supereggshell-merchant-uniapp-vue3@0.1.0 dev:h5
+> node ./node_modules/@dcloudio/vite-plugin-uni/bin/uni.js -p h5 --host 127.0.0.1 --port 5179
+
+Please note that in running mode, due to log output, sourcemap, and uncompressed source code, the performance and package size are not as good as release mode.
+Vite is compiled on demand, and clicking on an uncompiled page at runtime will compile first and then load, resulting in a slower display, and there is no such problem after release.
+Compiler version: 5.07（vue3）
+Compiling...
+
+  vite v5.2.8 dev server running at:
+
+  ➜  Local:   http://127.0.0.1:5179/
+
+  ready in 3114ms.
+
+09:41:53 [vite] hmr update /src/pages/home/index.vue
+09:52:26 [vite] page reload src/types/mappers.ts
+09:53:16 [vite] hmr update /src/pages/store/index.vue
+09:53:41 [vite] hmr update /src/pages/store/profile.vue
+09:54:26 [vite] hmr update /src/pages/store/business.vue, /src/pages/store/business.vue?vue&type=style&index=0&scoped=94d030cc&lang.scss
+09:55:52 [vite] hmr update /src/pages/store/business.vue
+09:56:13 [vite] hmr update /src/components/StoreModuleTabs.vue?vue&type=style&index=0&scoped=fd430acb&lang.scss, /src/components/StoreModuleTabs.vue
+09:56:33 [vite] hmr update /src/pages/board/index.vue, /src/pages/board/index.vue?vue&type=style&index=0&scoped=7464bbe9&lang.scss
+10:01:37 [vite] hmr update /src/pages/board/detail.vue
+10:18:39 [vite] hmr update /src/pages/order/index.vue
+10:18:39 [vite] hmr update /src/pages/order/detail.vue
+10:18:39 [vite] hmr update /src/pages/board/detail.vue
+10:18:39 [vite] hmr update /src/pages/store/profile.vue
+10:18:39 [vite] hmr update /src/pages/store/business.vue
+10:18:39 [vite] hmr update /src/pages/store/rooms.vue
+10:18:39 [vite] hmr update /src/pages/store/pricing.vue
+10:22:41 [vite] hmr update /src/pages/order/detail.vue
+10:22:41 [vite] hmr update /src/pages/board/detail.vue
+10:23:48 [vite] hmr update /src/pages/store/rooms.vue
+10:40:03 [vite] hmr update /src/components/MerchantOrderCard.vue, /src/components/MerchantOrderCard.vue?vue&type=style&index=0&scoped=31f1ab36&lang.scss
+10:40:03 [vite] hmr update /src/components/BoardRoomCard.vue, /src/components/BoardRoomCard.vue?vue&type=style&index=0&scoped=f33154cd&lang.scss

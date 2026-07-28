@@ -1,0 +1,1 @@
+<view class="asset-panel data-v-68a01b9f" bindtap="{{f}}"><view class="asset-panel__title data-v-68a01b9f">{{a}}</view><view class="asset-panel__value data-v-68a01b9f" style="{{'color:' + c}}">{{b}}</view><view wx:if="{{d}}" class="asset-panel__subtitle data-v-68a01b9f">{{e}}</view></view>

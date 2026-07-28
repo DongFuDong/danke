@@ -1,0 +1,14 @@
+.status-stack.data-v-4b7ec195 {
+  display: flex;
+  flex-direction: column;
+  gap: 16rpx;
+}
+.status-button.data-v-4b7ec195 {
+  padding: 18rpx 24rpx;
+  border: none;
+  border-radius: 16rpx;
+  background: #0ea5e9;
+  color: #ffffff;
+  font-size: 24rpx;
+  line-height: 1;
+}

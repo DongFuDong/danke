@@ -1,0 +1,6 @@
+{
+  "navigationBarTitleText": "订单续时",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell"
+  }
+}

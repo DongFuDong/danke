@@ -1,0 +1,9 @@
+{
+  "navigationBarTitleText": "充值中心",
+  "usingComponents": {
+    "app-page-shell": "../../components/app/AppPageShell",
+    "amount-info-bar": "../../components/AmountInfoBar",
+    "page-list-status": "../../components/PageListStatus",
+    "page-section-card": "../../components/PageSectionCard"
+  }
+}
